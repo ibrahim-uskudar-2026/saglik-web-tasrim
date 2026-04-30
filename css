@@ -1,0 +1,6 @@
+
+    git init – Mevcut bir dizini sürüm kontrolüne hazır yeni bir Git deposu olarak başlatmak için gerekli yapılandırma dosyalarını ve klasörlerini ayarlar.
+    git clone   – Bir deponun yerel bir kopyasını oluşturur. Tüm kod tabanını, dalları ve geçmişi kopyalar ve klonlanan depoların senkronize kalması için uzaktan izlemeyi ayarlar.
+    git add – Çalışma dizinindeki yeni oluşturulan veya değiştirilen dosyaları bir sonraki işleme dahil edilmek üzere işaretler. Bu, dosyaları hazırlama alanına ekler.
+    git commit - Staging alanındaki dosyaları deponun güncelleme geçmişinde yeni bir commit olarak kaydeder.
+    git push/pull – Yerel bir depoda yapılan değişiklikleri uzak bir depoda senkronize eder. git push, kaydedilen değişiklikleri uzak depolara aktarır ve bunları aynı proje üzerinde çalışan diğer kişilerin erişimine açar. git pull, uzaktaki en son değişiklikleri alır ve yerel depoda yapılan değişiklikleri diğerlerininkiyle günceller.
