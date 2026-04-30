@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Tablo Örneği</title>
+<style>
+table {
+  border-collapse: collapse;   /* Tek kenarlık için */
+  width: 80%;
+  margin: 20px auto;
+}
+
+th, td {
+  border: 1px solid #f0f00e;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #e02bcb;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #5cdba0;   /* Zebra çizgili tablo */
+}
+</style>
+</head>
+<body>
+
+<table>
+  <tr>
+    <th>Ad</th>
+    <th>Soyad</th>
+    <th>Yaş</th>
+  </tr>
+  <tr>
+    <td>Ahmet</td>
+    <td>Yılmaz</td>
+    <td>25</td>
+  </tr>
+  <tr>
+    <td>Ayşe</td>
+    <td>Demir</td>
+    <td>30</td>
+  </tr>
+  <tr>
+    <td>Mehmet</td>
+    <td>Çelik</td>
+    <td>28</td>
+  </tr>
+</table>
+
+</body>
+</html>

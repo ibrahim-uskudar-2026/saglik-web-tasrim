@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Form Örneği</title>
+<style>
+form {
+  width: 300px;
+  margin: 50px auto;
+  font-family: Arial, sans-serif;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+input[type="submit"] {
+  background-color: darkblue;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+input[type="submit"]:hover {
+  background-color: navy;
+}
+</style>
+</head>
+<body>
+
+<form action="#" method="post">
+  <label for="ad">Ad:</label>
+  <input type="text" id="ad" name="ad" placeholder="Adınızı girin" required>
+
+  <label for="soyad">Soyad:</label>
+  <input type="text" id="soyad" name="soyad" placeholder="Soyadınızı girin" required>
+
+  <label for="email">E-posta:</label>
+  <input type="email" id="email" name="email" placeholder="Email adresinizi girin" required>
+
+  <label for="cinsiyet">Cinsiyet:</label>
+  <select id="cinsiyet" name="cinsiyet" required>
+    <option value="">Seçiniz</option>
+    <option value="erkek">Erkek</option>
+    <option value="kadın">Kadın</option>
+    <option value="diğer">Diğer</option>
+  </select>
+
+  <label for="mesaj">Mesajınız:</label>
+  <textarea id="mesaj" name="mesaj" rows="4" placeholder="Mesajınızı yazın"></textarea>
+
+  <input type="submit" value="Gönder">
+</form>
+
+</body>
+</html>

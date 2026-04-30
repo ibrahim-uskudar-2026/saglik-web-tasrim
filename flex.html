@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Flexbox Örneği</title>
+<style>
+.container {
+  display: flex;               /* Flexbox’u aktif eder */
+  justify-content: center;     /* Yatay hizalama: start | center | end | space-between */
+  align-items: center;         /* Dikey hizalama: start | center | end | stretch */
+  gap: 10px;                   /* Elemanlar arası boşluk */
+  height: 200px;               /* Dikey ortalamayı görmek için yükseklik */
+  border: 2px solid #444;      /* Görselleştirmek için */
+  padding: 10px;
+}
+
+.item {
+  flex: 1;                     /* Elemanların eşit genişlemesini sağlar */
+  background-color: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  border-radius: 5px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="item">1. Eleman</div>
+  <div class="item">2. Eleman</div>
+  <div class="item">3. Eleman</div>
+  <div class="item">4. Eleman</div>
+  <div class="item">5. Eleman</div>
+  <div class="item">6. Eleman</div>
+</div>
+
+</body>
+</html>
